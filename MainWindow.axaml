@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Keylogger.MainWindow"
+        Title="Keystroke Demo (in-app only)"
+        Width="720" Height="440">
+  <Grid RowDefinitions="Auto,*,Auto" Margin="12">
+    <TextBlock x:Name="Header"
+               FontSize="16"
+               TextWrapping="Wrap"
+               Margin="0,0,0,8"
+               Text="Bu pencere FOKUSTAYKEN tuşları kaydeder.
+ESC veya Ctrl+Q ile çık."/>
+    <ListBox x:Name="LiveList" Grid.Row="1" FontFamily="Consolas"/>
+    <Button x:Name="OpenLogBtn" Grid.Row="2" Content="Log dosyasını aç" Height="36" HorizontalAlignment="Right" />
+  </Grid>
+</Window>
